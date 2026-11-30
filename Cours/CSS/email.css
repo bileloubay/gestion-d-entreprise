@@ -1,0 +1,76 @@
+e-mail-bloc, e-mail, e-mail-sender, sender-logo, sender-info, sender-alias, sender-acc,e-mail-date, e-mail-subject, e-mail-body{
+    display: block;
+}
+
+e-mail-bloc{
+    border-radius: 11px;
+    font-family: consolas;
+    font-weight: auto;
+    color: black;
+    max-width: 400px;
+    margin: auto;
+    overflow: auto;
+} 
+
+e-mail{
+    position: relative;
+    background-color: rgb(255, 189, 201);
+    border-radius: 11px;
+    padding: 10px;
+} 
+
+e-mail-sender{
+    display: flex;
+    gap: 10px;
+    &>sender-logo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 25px;
+        font-family: cursive;
+        background-color: var(--rose);
+        color: white;
+    }
+    &>sender-info{
+        &>sender-alias{
+            display: block;
+        }
+        &>sender-acc{
+            color: rgb(75, 75, 75);
+            font-size: 12px;
+        }
+
+    }
+}
+
+e-mail-date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: clamp(3px, 2.5vw, 10px);
+    font-weight: bold;
+}
+
+e-mail-subject{
+    border-block: 1px solid rgba(119, 119, 119, 0.277);
+    padding-block: 5px;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    &>div:first-child{
+        color: rgb(114, 114, 114);
+        padding-right: 10px;
+    }
+    &>div:last-child{
+        font-size: 13px;
+    }
+} 
+
+e-mail-body{
+    font-size: 13px;
+}
