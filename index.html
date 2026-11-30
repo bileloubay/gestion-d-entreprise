@@ -90,33 +90,38 @@
         let content = "";
         const courses = {
             "&Important": {
-                "Devoir Surveillé": {
-                    "path": "Cours/Examen.html", 
-                    "label" : "Examen Écrit", 
-                    "desc" : "Jeudi le 3 Décembre<br>À 15h20min<br>(Commun)" 
-                },
-
-                "Contrôle Continu": {
-                    "path": "Cours/Projet.html", 
-                    "label" : "Projet à Présenter", 
-                    "desc" : "Le 10 Décembre" 
+                "parts" : {
+                    "Devoir Surveillé": {
+                        "path": "Cours/Examen.html", 
+                        "label" : "Examen Écrit", 
+                        "desc" : "Jeudi le 3 Décembre<br>À 15h20min<br>(Commun)" 
+                    },
+    
+                    "Contrôle Continu": {
+                        "path": "Cours/Projet.html", 
+                        "label" : "Projet à Présenter", 
+                        "desc" : "Le 10 Décembre" 
+                    }
                 }
             },
             
             "&Chapitre 01 : L'Entreprise" : {
-                "Section 01": {
-                    "path": "Cours/Chapitre1.1.html", 
-                    "label" : "Définition de l'entreprise"
-                },
-
-                "Section 02": {
-                    "path": "Cours/Chapitre1.2.html", 
-                    "label" : "Le rôle de l'entreprise"
-                },
-
-                "Section 03": {
-                    "path": "Cours/Chapitre1.3.html", 
-                    "label" : "Typologie des entreprises"
+                "path": "Cours/Chapitre1.html",
+                "parts" : {
+                    "Section 01": {
+                        "path": "Cours/Chapitre1.1.html", 
+                        "label" : "Définition de l'entreprise"
+                    },
+    
+                    "Section 02": {
+                        "path": "Cours/Chapitre1.2.html", 
+                        "label" : "Le rôle de l'entreprise"
+                    },
+    
+                    "Section 03": {
+                        "path": "Cours/Chapitre1.3.html", 
+                        "label" : "Typologie des entreprises"
+                    }
                 }
             },
 
@@ -158,12 +163,12 @@
             if (cours[0][0] == "&") {
                 console.log(cours[0].substring(1, cours[0].length));
                 
-                content += `<fieldset>
+                content += `<fieldset ${(Object.hasOwn(cours[1], "path") ? `pointer onclick="window.location.href = '${cours[1].path}'"` : '')}>
                     <legend>
                         ${cours[0].substring(1, cours[0].length)}
                     </legend>`
 
-                for (const scours of Object.entries(cours[1])) {
+                for (const scours of Object.entries(cours[1].parts)) {
                     content += card_generator(scours, ['style="width: fit-content; border-width: 2px;border-color: var(--srose)"', 'style="border-width: 2px;font-size: 12px;right: 11px;"', " brd-c-srose srose"])
                 }
                 content += "</fieldset>"
