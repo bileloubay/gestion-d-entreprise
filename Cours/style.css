@@ -29,6 +29,18 @@ body{
 
 }
 
+access-link{
+    display: block;
+    position: relative;
+    text-align: center;
+    color: var(--rose);
+    font-size: 16px;
+    &>access-link-body{
+        cursor: pointer;
+        text-decoration: underline;
+    }
+}
+
 .center-element{
     margin-inline: auto;
 }

@@ -32,8 +32,17 @@ const email_construct = (email) =>{
 }
 
 document.querySelectorAll("e-mail-bloc").forEach(email => {
-    console.log(email);
-    
     email_construct(email)
-    console.log(email.innerHTML);
+});
+
+
+const link_construct = (link) =>{
+    link.innerHTML = 
+`<access-link-arrow>&hookrightarrow;</access-link-arrow> <access-link-body onclick="window.location.href = '${link.getAttribute("link")}'">
+    ${link.textContent} (${link.getAttribute("type")})
+</access-link-body>`
+}
+
+document.querySelectorAll("access-link").forEach(link => {
+    link_construct(link)
 });
