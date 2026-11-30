@@ -21,6 +21,7 @@
 
     --card: var(--rose);
     --card-bg: var(--lrose);
+    --card-bg-soft: var(--lrose-soft);
     --card-sep: var(--srose);
 
 
@@ -56,9 +57,10 @@
     --steal: #32aea8;
 
         /* Rose, Light Rose, Soft Rose */
-    --rose: rgb(189, 7, 76);
-    --lrose: rgb(254, 107, 163);
-    --srose: var(--rose);
+    --rose: rgb(171, 6, 69);
+    --lrose: rgb(255, 145, 187);
+    --lrose-soft: rgba(254, 107, 163, 0.05);
+    --srose: rgb(235, 22, 103);
 
         /* Orange, Light Orange, Soft Orange */
     --orange: rgb(209, 67, 15);

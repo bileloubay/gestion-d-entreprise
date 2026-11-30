@@ -6,24 +6,79 @@
     <title>Document</title>
     <link rel="stylesheet" href="Cours/style.css">
     <style>
+        /* body{
+            background-color: #fff;
+        } */
         card-container{
+            /* background-color: #fff; */
             justify-content:space-evenly;
             align-items: stretch;
+            gap: 20px;
         }
         .card{
             all: unset;
             display: block;
             cursor: pointer;
             position: relative;
-            border: 2px solid var(--card);
+            border: 3px solid var(--card);
             padding: 10px 10px 20px;
             min-width: 300px;
-            width: 40%;
-            margin: 10px;
+            width: 100%;
+            margin-block: 10px;
 
-            background-color: var(--card-bg);
-            border-radius: 25px;
+            background-color: var(--card-bg-soft);
+            border-radius: 11px;
+            /* border-top-left-radius: 0; */
             text-align: center;
+        }
+
+        card-label{
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 11px;
+            transform: translateY(calc(-50% - 1px));
+            color: var(--card);
+
+            background-color: black;
+            font-size: 16px;
+            font-weight: bold;
+
+            border: 3px solid var(--card);
+
+            border-radius: 11px;
+            padding: 2px 10px;
+
+        }
+        
+        card-content{
+            color: var(--card-bg);
+        }
+
+        fieldset{
+            display: block;
+            width: 100%;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content:space-evenly;
+            align-items: stretch;
+            border-color: var(--card);
+            border-width: 3px;
+            border-style: solid;
+            border-radius: 11px;
+            background-color: var(--card-bg-soft);
+            padding-block: 20px;
+            margin-bottom: 10px;
+            margin-inline: 0;
+        }
+        legend{
+            color: var(--card);
+            font-weight: bold;
+            padding-inline: 10px;
+            background-color: black;
+            border-radius: 11px;
+            border: 3px solid var(--card);
         }
     </style>
 </head>
@@ -32,29 +87,97 @@
     <card-container></card-container>
     
     <script>
-        const iframe = 
-        cardCont = document.querySelector("card-container");
+        let content = "";
         const courses = {
-            "*": {"path": "Cours/Examen.html", "label" : "Examen Écrit", "desc" : "Jeudi le 3 Décembre<br>À 15h20min<br>(Commun)" },
-            "**": {"path": "Cours/Projet.html", "label" : "Projet à Présenter", "desc" : "07 &longrightarrow; 12 Décembre" },
-            "01": {"path": "Cours/Section 01.html", "label" : "Introduction à la Gestion", "desc" : "Découvrir les principes fondamentaux de la gestion, ces objectifs et ses quatre fonctions essentielles." },
-            "02": {"path": "Cours/Section 02.html", "label" : "L'Entreprise : Visions et Rôles", "desc" : "Comprendre les différentes visions de l'entreprise, son fonctionnement et ses rôles." },
-            "03": {"path": "Cours/Section 03.html", "label" : "Typologie des Entreprises", "desc" : "Découvrir les différents critères de classification des entreprises." },
-        }
-        for (const cours of Object.entries(courses)) {
-            console.log(cours);
+            "&Important": {
+                "Devoir Surveillé": {
+                    "path": "Cours/Examen.html", 
+                    "label" : "Examen Écrit", 
+                    "desc" : "Jeudi le 3 Décembre<br>À 15h20min<br>(Commun)" 
+                },
+
+                "Contrôle Continu": {
+                    "path": "Cours/Projet.html", 
+                    "label" : "Projet à Présenter", 
+                    "desc" : "Le 10 Décembre" 
+                }
+            },
             
-            cardCont.innerHTML += `
-                <a class="card" target="_self" href="${cours[1].path}">
-                    <card-number>${cours[0]}</card-number>
-                    <card-title>${cours[1].label}</card-title>
-                    <card-content>${cours[1].desc}</card-content>
+            "&Chapitre 01 : L'Entreprise" : {
+                "Section 01": {
+                    "path": "Cours/Chapitre1.1.html", 
+                    "label" : "Définition de l'entreprise"
+                },
+
+                "Section 02": {
+                    "path": "Cours/Chapitre1.2.html", 
+                    "label" : "Le rôle de l'entreprise"
+                },
+
+                "Section 03": {
+                    "path": "Cours/Chapitre1.3.html", 
+                    "label" : "Typologie des entreprises"
+                }
+            },
+
+            "Chapitre 02": {
+                "path": "Cours/Chapitre2.html", 
+                "label" : "L'environnement de l'entreprise"
+            },
+
+            "Chapitre 03": {
+                "path": "Cours/Chapitre3.html", 
+                "label" : "Le processus de gestion"
+            },
+
+            "Chapitre 04": {
+                "path": "Cours/Chapitre4.html", 
+                "label" : "Le manager"
+            },
+        }
+
+
+        const card_generator = (cours, add=["", "", ""]) => {
+            this_card_content = `<card-content lrose>${cours[1].desc}</card-content>`
+            return `
+                <a class="card" target="_self" href="${cours[1].path}" ${add[0]}>
+                    <card-label ${add[1]}${add[2]}>
+                        ${cours[0]}
+                    </card-label>
+                    <card-title ${add[2]} ${(Object.hasOwn(cours[1], "desc") ? "" : 'style="border-bottom: none;margin-bottom: 0;padding-bottom: 0;"')}>${cours[1].label}</card-title>
+                    ${(Object.hasOwn(cours[1], "desc") ? this_card_content : "")}
                 </a>
-            `
-            
+                `
         }
 
 
+        for (const cours of Object.entries(courses)) {
+
+            console.log(cours);
+
+            if (cours[0][0] == "&") {
+                console.log(cours[0].substring(1, cours[0].length));
+                
+                content += `<fieldset>
+                    <legend>
+                        ${cours[0].substring(1, cours[0].length)}
+                    </legend>`
+
+                for (const scours of Object.entries(cours[1])) {
+                    content += card_generator(scours, ['style="width: fit-content; border-width: 2px;border-color: var(--srose)"', 'style="border-width: 2px;font-size: 12px;right: 11px;"', " brd-c-srose srose"])
+                }
+                content += "</fieldset>"
+                
+                
+            }else{
+                content += card_generator(cours)
+            }
+            
+            
+        }
+        document.querySelector("card-container").innerHTML = content;
+        console.log(content);
+        
     </script>
 </body>
 </html>

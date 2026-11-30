@@ -159,8 +159,27 @@ stylo{
     &[ brd-l-c]{border-left-color   : attr( brd-l-c type(<color>));}
 
 
+/*====  ====*/
+/* *************** Border - COLOR *************** */
+    &[brd-c-titre]{
+        border-color: var(--titre);
+    }
+    
+    &[brd-c-lrose]{
+        border-color: var(--lrose);
+    }
+
+    &[brd-c-srose]{
+        border-color: var(--srose);
+    }
+
 
 /* *************** COLORS *************** */
+
+    /*==== Titre ====*/
+    &[titre]{
+        color: var(--titre);
+    }
 
     /*==== Bleu ====*/
     &[bleu]{
