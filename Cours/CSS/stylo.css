@@ -35,7 +35,7 @@ stylo{
         width: attr(maxpc-w type(<percentage>));
     }
 
-    &[w-fit-cont]{
+    &[w-fit-content]{
         width: fit-content;
     }
 
@@ -124,6 +124,10 @@ stylo{
 
 
     /* *************** BORDERS *************** */
+    /*==== standard ====*/
+    &[no-brd]{border : none;}
+
+
     /*==== radius ====*/
     &[brd-rad]{border-radius: attr(brd-rad px);}
     &[brd-tl-rad]{border-radius: attr(brd-tl-rad px);}

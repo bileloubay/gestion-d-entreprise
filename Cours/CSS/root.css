@@ -1,5 +1,5 @@
 :root {
-    --bg: rgb(0, 0, 0);
+    --bg: rgb(0, 0, 17);
 
     --titre: #b7042b;
     --titre-bg: #a92441;
@@ -31,11 +31,11 @@
 
 
     /* Couleurs */
-    --defaut: var(--bleu);
+    --defaut: var(--lbleu);
 
         /* Bleu et Light Bleu */
-    --bleu: rgb(40, 86, 191);
-    --lbleu: rgb(4, 4, 131);
+    --bleu: rgb(4, 4, 131);
+    --lbleu: rgb(98, 134, 216);
 
         /* Noir, Light Noir */
     --noir: black;
