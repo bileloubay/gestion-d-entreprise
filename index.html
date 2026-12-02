@@ -167,12 +167,7 @@
 
 
         for (const cours of Object.entries(courses)) {
-
-            console.log(cours);
-
             if (cours[0][0] == "&") {
-                console.log(cours[0].substring(1, cours[0].length));
-                
                 content += `<fieldset ${(Object.hasOwn(cours[1], "path") ? `pointer onclick="window.location.href = '${cours[1].path}'"` : '')}>
                     <legend>
                         ${cours[0].substring(1, cours[0].length)}
@@ -191,7 +186,6 @@
             
         }
         document.querySelector("card-container").innerHTML = content;
-        console.log(content);
         
     </script>
     <script src="Cours/script.js"></script>
