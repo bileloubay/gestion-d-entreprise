@@ -10,7 +10,8 @@ card-caption{
     padding: 5px 20px;
     border-radius: 12px;
     font-weight: bold;
-    color: var(--card-sep);
+    color: var(--card);
+    text-align: center;
     /* -webkit-text-stroke: 0.5px var(--card-bg); */
     background-color: var(--card-bg);
 }

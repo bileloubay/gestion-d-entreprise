@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>L'Entreprise : Visions et Rôles</title>
     <link rel="stylesheet" href="style.css">
+
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs';
+
+        mermaid.initialize({
+            startOnLoad: true,
+            themeVariables: {
+                fontSize: '16px',
+                fontFamily: 'cursive',
+                fontWeight: '800',
+            }
+        });
+    </script>
 </head>
 <body>
 <titre pointer onclick="window.location.href='../index.html'">
@@ -89,19 +102,22 @@
         </pad>
         
         <!-- <sep3><sp></sp></sep3> -->
-        
-        <card-caption>La différence entre fournisseurs et sous-traitants</card-caption>
-        
-        <card-container>
-            <card>
-                <card-title>Fournisseurs</card-title>
-                <card-content>Ils fournissent à l'entreprise des biens ou des services dont elle a besoin pour fonctionner ou produire</card-content>
-            </card>
-            <card>
-                <card-title>Sous-traitants</card-title>
-                <card-content>Ils réalisent une partie du travail ou de la production à la place de l'entreprise, selon ses besoins ou ses exigences</card-content>
-            </card>
-        </card-container>
+
+        <st-rs>La différence entre fournisseurs et sous-traitants</st-rs>
+            <pad>
+                <st-rs>Fournisseurs</st-rs>
+                <pad>
+                    <p>
+                        Ils fournissent à l'entreprise des biens ou des services dont elle a besoin pour fonctionner ou produire
+                    </p>
+                </pad>
+                <st-rs>Sous-traitants</st-rs>
+                <pad>
+                    <p>
+                        Ils réalisent une partie du travail ou de la production à la place de l'entreprise, selon ses besoins ou ses exigences
+                    </p>
+                </pad>
+            </pad>
 
 <!-- <sepC><sp></sp></sepC> -->
 
@@ -153,20 +169,9 @@
         <st2>3. L'entreprise : une cellule sociale</st2>
         <pad>
         L'entreprise est un groupe d'individus qui travaillent ensemble pour réaliser un objectif commun dans une structure organisée, avec :
-        <card-container>
-            <card-cell3>
-                Des rôles
-            </card-cell3>
-            <card-cell3>
-                Des prises de décision
-            </card-cell3>
-            <card-cell3>
-                <u>Un contrôle</u>
-            </card-cell3>
-        </card-container>
-        <p w-fit-cont mauve bgc-lmauve gras e-centre p-in="10" p-bl="2" brd-rad="12" souligne>
-            Remarque : Le contrôle est le plus important
-        </p> 
+            <st-or block no-brd>Des rôles</st-or>
+            <st-or block no-brd>Des prises de décision</st-or>
+            <st-or block no-brd><u>Un contrôle</u> <i size="12">(le plus important)</i></st-or>
         <br>
 
         Ce n'est pas simplement une machine à produire, c'est aussi un lieu de vie, de relations humaines, de hiérarchie, de coopération et parfois de conflits.
@@ -191,29 +196,25 @@
 
         L'entreprise est un système ouvert car elle échange en permanence avec son environnement (clients, fournisseurs, concurrents, banques, État, nature, etc.) et s'y adapte de façon continue. <br><br>
 
-        <card-caption>Caractéristiques de l'entreprise</card-caption>
-        <card-container>
-            <card>
-                <card-number>1</card-number>
-                <card-title>Évolutive</card-title>
-                <card-content>Elle change avec le temps.</card-content>
-            </card>
-            <card>
-                <card-number>2</card-number>
-                <card-title>Finalisée</card-title>
-                <card-content>Elle possède ses propres objectifs.</card-content>
-            </card>
-            <card>
-                <card-number>3</card-number>
-                <card-title>Régulée</card-title>
-                <card-content>Elle est pilotée et dirigée par une direction.</card-content>
-            </card>
-            <card>
-                <card-number>4</card-number>
-                <card-title>Composée de sous-systèmes</card-title>
-                <card-content>Production, commercial, finance, ressources humaines, informatique, etc.</card-content>
-            </card>
-        </card-container>
+        <st-rs>Caractéristiques de l'entreprise</st-rs>
+        <pad>
+            <st-rs>Évolutive</st-rs>
+            <pad p-bl="5">
+                Elle change avec le temps.
+            </pad>
+            <st-rs>Finalisée</st-rs>
+            <pad p-bl="5">
+                Elle possède ses propres objectifs.
+            </pad>
+            <st-rs>Régulée</st-rs>
+            <pad p-bl="5">
+                Elle est pilotée et dirigée par une direction.
+            </pad>
+            <st-rs>Composée de sous-systèmes</st-rs>
+            <pad p-bl="5">
+                Production, commercial, finance, ressources humaines, informatique, etc.
+            </pad>
+        </pad>
         <!-- <sep3><sp></sp></sep3> -->
         
         <st3>La part de marché</st3>
@@ -261,36 +262,21 @@
 <st1>II. Rôle de l'entreprise</st1>
 <pad>
     <p e-center>L'entreprise remplit trois rôles</p>
-    <card-container>
-        <card-cell2>
-            <card-number>1</card-number>
-            Rôle Économique
-        </card-cell2>
-        <card-cell2>
-            <card-number>2</card-number>
-            Rôle Social
-        </card-cell2>
-        <card-cell2>
-            <card-number>3</card-number>
-            Rôle Sociétal
-        </card-cell2>
-    </card-container>
+    <pad>
+        <st2 block no-brd size="18">1. Rôle Économique</st2>
+        <st2 block no-brd size="18">2. Rôle Social</st2>
+        <st2 block no-brd size="18">3. Rôle Sociétal</st2>
+    </pad>
 
     <st2>1. Le rôle économique</st2>
     <pad>
         En tant qu'entité économique, l'entreprise optimise ses ressources et ses facteurs de production afin de :
-        <card-container>
-            <card-cell>
-                    Augmenter son chiffre d'affaires
-            </card-cell>
-            <card-cell>
-                    Maximiser son profit
-            </card-cell>
-            <card-cell>
-                    Accroître ses parts de marché
-            </card-cell>
+        <pad>
+            <st-or block no-brd>1. Augmenter son chiffre d'affaires</st-or>
+            <st-or block no-brd>2. Maximiser son profit</st-or>
+            <st-or block no-brd>3. Accroître ses parts de marché</st-or>
+        </pad>
 
-        </card-container>
         <ul>
         </ul>
     </pad>
@@ -298,21 +284,24 @@
 <!-- <sep2><sp></sp></sep2> -->
 
 
-    <st2>2. Le rôle social</st2>
+<st2>2. Le rôle social</st2>
     <pad>
-        Ce rôle concerne les relations entre les salariés (personnel, employés). <br><br>
-<br>
-        <card-caption>Le rôle social s'étend sur deux axes</card-caption>
-        <card-container>
-            <card>
-                <card-title>Harmonisation des relations</card-title>
-                <card-content>Créer un climat de coopération et gérer les conflits entre les employés.</card-content>
-            </card>
-            <card>
-                <card-title>Facilitation de l'inclusion</card-title>
-                <card-content>Impliquer les employés dans les décisions de l'entreprise (consultation avant décision, etc.).</card-content>
-            </card>
-        </card-container>
+        <p>
+            Ce rôle concerne les relations entre les salariés (personnel, employés).
+        </p>
+        <p>Le rôle social s'étend sur deux axes</p>
+        <st-rs>Harmonisation des relations</st-rs>
+        <pad>
+            <p>
+                Créer un climat de coopération et gérer les conflits entre les employés.
+            </p>
+        </pad>
+        <st-rs>Facilitation de l'inclusion</st-rs>
+        <pad>
+            <p>
+                Impliquer les employés dans les décisions de l'entreprise (consultation avant décision, etc.).
+            </p>
+        </pad>
     </pad>
 
 <!-- <sep2><sp></sp></sep2> -->
@@ -320,28 +309,23 @@
 
     <st2>3. Le rôle sociétal</st2>
     <pad>
-        <div style="max-width: 100%;overflow: auto;">
-            <div style=" width: 250px;" e-centre t-centre bgc="var(--lrose)" gras brd-rad="25" p="20" pt="1">
-                <div>
-                    <p size="24"><span rose>Socié</span><span lbleu>tal</span></p>
-                </div><br>
-                <div flex-just-cont="space-around">
-                    <span size="14" block t-centre rose block w="70" t-deb brd-b-w="2" brd-b-s="solid" brd-b-c="var(--rose)">
-                        Société
-                    </span>
-                    <!-- <blank block w="50"></blank> -->
-                    <span size="14" block t-centre lbleu block w="115" t-fin brd-b-w="2" brd-b-s="solid" brd-b-c="var(--lbleu)">
-                        Environnemental
-                    </span>
-                </div>
+        <div class="mermaid" t-centre>
+                flowchart TB
+                A[Socié tal] --> B[Société]
+                A --> C[Environnemental]
+
+                classDef classA fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:13px,font-weight:bold
+                classDef classBC fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:10px,font-weight:bold
+                linkStyle 0,1 stroke:#06847e
+
+                class A classA
+                class B,C classBC
             </div>
-        </div>
         <br>
         Ce rôle se rapproche de la Responsabilité Sociétale des Entreprises (RSE). <br><br>
 
-        L'entreprise est un acteur citoyen responsable envers la société.<br>
-        Elle doit donc aligner (concilier) ses intérêts avec ceux de la collectivité. <br>
-        Elle contribut à la lutte contre le chômage et assure une responsabilité écologique
+        L'entreprise est un acteur citoyen responsable envers la société, elle doit donc aligner (concilier) ses intérêts avec ceux de la collectivité. <br><br>
+        L'entreprise contribut à la lutte contre le chômage et assure une responsabilité écologique
     </pad>
     
 </pad>

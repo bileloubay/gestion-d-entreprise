@@ -34,7 +34,7 @@ access-link{
     position: relative;
     text-align: center;
     color: var(--rose);
-    font-size: 16px;
+    font-size: 12px;
     margin-bottom: 30px;
     &>access-link-body{
         cursor: pointer;

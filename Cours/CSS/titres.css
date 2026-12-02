@@ -5,8 +5,8 @@ titre{
     padding-block: 5px;
     color: var(--titre);
     text-align: center;
-    font-size: 30px;
-    font-family: cursive;
+    font-size: 24px;
+    font-family: 'Courier New', Courier, monospace;
 
 }
 
@@ -19,12 +19,14 @@ st1, st2, st3, st-or, st-rs{
     padding-right: 10px;
     margin-top: 10px;
     padding-bottom: 3px;
-    &~pad:not(.unset){
-        border-left: 3px double;
-        border-bottom: 3px double;
-        /* padding-bottom: 15px; */
-        margin-bottom: 0px;
-        --border-opacity: 100%;
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            border-left: 3px double;
+            border-bottom: 3px double;
+            /* padding-bottom: 15px; */
+            margin-bottom: 0px;
+            --border-opacity: 100%;
+        }
     }
     
 }
@@ -32,11 +34,13 @@ st1, st2, st3, st-or, st-rs{
 
 st1{
     color: var(--stitre1);
-    font-size: 26px;
+    font-size: 20px;
     border-color: rgb(from var(--stitre1) r g b / var(--border-opacity));
-    &~pad:not(.unset){
-        margin-bottom: 20px;
-        border-color: rgb(from var(--stitre1) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 20px;
+            border-color: rgb(from var(--stitre1) r g b / var(--border-opacity));
+        }
     }
 }
 
@@ -44,11 +48,13 @@ st1{
 
 st2{
     color: var(--stitre2);
-    font-size: 22px;
+    font-size: 19px;
     border-color: rgb(from var(--stitre2) r g b / var(--border-opacity));
-    &~pad:not(.unset){
-        margin-bottom: 10px;
-        border-color: rgb(from var(--stitre2) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 10px;
+            border-color: rgb(from var(--stitre2) r g b / var(--border-opacity));
+        }
     }
 }
 
@@ -59,19 +65,11 @@ st3{
     font-size: 18px;
     /* margin-inline: auto; */
     border-color: rgb(from var(--stitre3) r g b / var(--border-opacity));
-    &~pad:not(.unset){
-        margin-bottom: 7px;
-        border-color: rgb(from var(--stitre3) r g b / var(--border-opacity));
-    }
-}
-
-st-or{
-    color: var(--orange);
-    font-size: 16px;
-    border-color: rgb(from var(--orange) r g b / var(--border-opacity));
-    /* margin-inline: auto; */
-    &~pad:not(.unset){
-        border-color: rgb(from var(--orange) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 7px;
+            border-color: rgb(from var(--stitre3) r g b / var(--border-opacity));
+        }
     }
 }
 
@@ -80,7 +78,22 @@ st-rs{
     font-size: 17px;
     border-color: rgb(from var(--rose) r g b / var(--border-opacity));
     /* margin-inline: auto; */
-    &~pad:not(.unset){
-        border-color: rgb(from var(--rose) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            border-color: rgb(from var(--rose) r g b / var(--border-opacity));
+        }
     }
 }
+
+st-or{
+    color: var(--orange);
+    font-size: 16px;
+    border-color: rgb(from var(--orange) r g b / var(--border-opacity));
+    /* margin-inline: auto; */
+    &:not([no-brd]){
+        &~pad:not(.unset){
+        border-color: rgb(from var(--orange) r g b / var(--border-opacity));
+        }
+    }
+}
+

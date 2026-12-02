@@ -105,55 +105,71 @@
                 class A,B,C,D classf
             </div>
             
-            <br><br>
-            
-            <card-caption>Exemple</card-caption>
-            <card-container>
-                <card>
-                    <card-title>Planifier</card-title>
-                    <card-content>Définir le projet</card-content>
-                </card>
-                <card>
-                    <card-title>Organiser</card-title>
-                    <card-content>Répartir les tâches</card-content>
-                </card>
-                <card>
-                    <card-title>Diriger</card-title>
-                    <card-content>Mobiliser les équipes</card-content>
-                </card>
-                <card>
-                    <card-title>Contrôler</card-title>
-                    <card-content>Vérifier les résultats</card-content>
-                </card>
-            </card-container>
+            <p>Exemple :</p>
+
+            <div class="mermaid">
+                flowchart LR
+                A[Définir le projet] --> B[Répartir les tâches]
+                B --> C[Mobiliser les équipes]
+
+                C --> D[Vérifier les résultats]
+
+                classDef classf fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:16px,font-weight:bold
+                linkStyle 0,1,2 stroke:#06847e
+
+                class A,B,C,D classf
+            </div>
     
-            <h3>Définition d'un processus</h3>
+            <st3>Définition d'un processus</st3>
             <pad>
                 Un processus est un ordre ou un enchaînement logique (incrémental) d'étapes qui transforment les éléments d'entrée en résultats.
             </pad>
             
-            <h3>Les quatre fonctions expliquées</h3>
-            
-            <ul>
-                <li>Planifier : Savoir où l'on va et définir les objectifs à atteindre.</li>
-                <li>Organiser : Répartir les moyens, les ressources et les tâches.</li>
-                <li>Diriger : Mobiliser et guider les personnes pour atteindre les objectifs.</li>
-                <li>Contrôler : Vérifier les résultats, identifier les écarts et apporter les corrections nécessaires.</li>
-            </ul>
+            <st3>Les quatre fonctions expliquées</st3>
+            <pad>
+                <st-rs>1. Planifier</st-rs>
+                <pad>
+                    Savoir où l'on va et définir les objectifs à atteindre.
+                </pad>
+                <st-rs>2. Organiser</st-rs>
+                <pad>
+                    Répartir les moyens, les ressources et les tâches.
+                </pad>
+                <st-rs>3. Diriger</st-rs>
+                <pad>
+                    Mobiliser et guider les personnes pour atteindre les objectifs.
+                </pad>
+                <st-rs>4. Contrôler</st-rs>
+                <pad>
+                    Vérifier les résultats, identifier les écarts et apporter les corrections nécessaires.
+                </pad>
+            </pad>
         </pad>
 
 
         <st2>4. Pourquoi ces quatre fonctions sont-elles interdépendantes ?</st2>
         <pad>
-            Ces quatre fonctions sont interdépendantes, car aucune ne peut être supprimée sans fragiliser les autres. <br><br>
+            <p>
+                Ces quatre fonctions sont interdépendantes, car aucune ne peut être supprimée sans fragiliser les autres.
+            </p>
             
-            <ul>
-                <li>Sans planification : L'organisation n'a pas de but clairement défini.</li>
-                <li>Sans organisation : La direction ne dispose pas d'un cadre de travail clair.</li>
-                <li>Sans direction : Les personnes risquent de manquer de motivation ou de coordination.</li>
-                <li>Sans contrôle : On ne sait pas si les objectifs ont été atteints et si des corrections sont nécessaires.</li>
+            <st-rs no-brd>Sans planification </st-rs>
+            <pad>
+                L'organisation n'a pas de but clairement défini.
+            </pad>
+            <st-rs no-brd>Sans organisation </st-rs>
+            <pad>
+                La direction ne dispose pas d'un cadre de travail clair.
+            </pad>
+            <st-rs no-brd>Sans direction </st-rs>
+            <pad>
+                Les personnes risquent de manquer de motivation ou de coordination.
+            </pad>
+            <st-rs no-brd>Sans contrôle </st-rs>
+            <pad>
+                On ne sait pas si les objectifs ont été atteints et si des corrections sont nécessaires.
+            </pad>
     
-            </ul>
         </pad>
     </pad>
 <!-- <sep0><sp></sp></sep0> -->
