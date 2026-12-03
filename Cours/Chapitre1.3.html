@@ -42,16 +42,29 @@
     <p>On peut classer les entreprises selon plusieurs critères :</p>
     <div class="mermaid">
         flowchart TD
-        A[Classification] --> B1[Juridique]
-        A --> B2[Économique]
+        A[Classification]
+        B1[Juridique]
+        B2[Économique]
 
-        B2 --> C1[Taille]
-        B2 --> C2[Activité]
-        B2 --> C3[Nature et Mode de Production]
+        A --> B1
+        A --> B2 
+
+        C1[Taille]
+        C2[Activité]
+        C3[Nature et Mode de Production]
         
-        B1 --> C4[Entreprises Privées]
-        B1 --> C5[Entreprises Publiques]
-        B1 --> C6[Sociétés Civiles]
+        C4[Entreprises Privées]
+        C5[Entreprises Publiques]
+        C6[Sociétés Civiles]
+        
+
+        B2 --> C1
+        B2 --> C2
+        B2 --> C3
+        
+        B1 --> C4
+        B1 --> C5
+        B1 --> C6
 
         classDef classA fill:#a92441,stroke:#6f041b,stroke-width:3px,color:black,font-size:16px,font-weight:bold
         linkStyle 0,1 stroke:#6f041b
@@ -382,14 +395,14 @@
                 <p>- Établissements de crédit et d'assurance (banques…)</p>
             </pad>
 
-            <st3>2. Domaine d'activité des entreprises</st3>
+            <st3>2. Branche d'activité des entreprises</st3>
             <pad>
                 Les entreprises qui offrent des produits de même nature ou de même catégorie sont regroupées dans une même branche d'activité (agroalimentaire, textile…).
             </pad>
 
-            <st3>3. Domaine d'activité des entreprises</st3>
+            <st3>3. Secteur d'activité des entreprises</st3>
             <pad>
-                Les entreprises sont regroupées selon la nature de leurs activités et des biens ou services produits.
+                Les entreprises sont regroupées selon la nature de leurs activités et des biens ou services produits. <br>
                 <st-rs>1. Secteur primaire</st-rs>
                 <pad>
                     Regroupe les activités productives de matières premières non transformées (pêche, chasse, agriculture…)
@@ -429,6 +442,6 @@
             </pad>
         </pad>
     </pad>
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
 </body>
 </html>

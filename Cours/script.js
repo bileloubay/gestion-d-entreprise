@@ -46,3 +46,5 @@ const link_construct = (link) =>{
 document.querySelectorAll("access-link").forEach(link => {
     link_construct(link)
 });
+
+import {} from "./Js/flowchart.js";

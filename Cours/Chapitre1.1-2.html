@@ -5,19 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Définition et rôles de l'entreprise</title>
     <link rel="stylesheet" href="style.css">
-
-    <script type="module">
-        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs';
-
-        mermaid.initialize({
-            startOnLoad: true,
-            themeVariables: {
-                fontSize: '16px',
-                fontFamily: 'cursive',
-                fontWeight: '800',
-            }
-        });
-    </script>
 </head>
 <body>
 <titre pointer onclick="window.location.href='../index.html'">
@@ -306,21 +293,23 @@
 
 <!-- <sep2><sp></sp></sep2> -->
 
+    <!-- 
+        classDef classA fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:13px,font-weight:bold
+        classDef classBC fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:10px,font-weight:bold
+        linkStyle 0,1 stroke:#06847e
 
+        class A classA
+        class B,C classBC
+    -->
     <st2>3. Le rôle sociétal</st2>
     <pad>
-        <div class="mermaid" t-centre>
-                flowchart TB
-                A[Socié tal] --> B[Société]
-                A --> C[Environnemental]
-
-                classDef classA fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:13px,font-weight:bold
-                classDef classBC fill:#32aea8,stroke:#06847e,stroke-width:3px,color:black,font-size:10px,font-weight:bold
-                linkStyle 0,1 stroke:#06847e
-
-                class A classA
-                class B,C classBC
-            </div>
+        <flowchart fcdir="TB" t-centre>
+            A[Socié tal]
+            B[Société]
+            C[Environnemental];
+            A-B
+            A-C
+        </flowchart>
         <br>
         Ce rôle se rapproche de la Responsabilité Sociétale des Entreprises (RSE). <br><br>
 
@@ -330,6 +319,6 @@
     
 </pad>
 <!-- <sep0><sp></sp></sep0> -->
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
 </body>
 </html>

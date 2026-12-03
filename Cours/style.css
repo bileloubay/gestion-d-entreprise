@@ -29,6 +29,14 @@ body{
 
 }
 
+flowchart{
+    display: block;
+}
+.mermaid svg .node rect{
+    rx: 17px;
+    ry: 17px;
+}
+
 access-link{
     display: block;
     position: relative;
